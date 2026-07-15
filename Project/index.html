@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Biniyam Tesfaye — premium personal portfolio with cinematic interactions and futuristic design."
+    />
+    <title>Biniyam Tesfaye | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  </head>
+  <body>
+    <div class="preloader" aria-hidden="true">
+      <div class="preloader__content">
+        <div class="preloader__logo">BT</div>
+        <div class="preloader__bar">
+          <span class="preloader__fill"></span>
+        </div>
+        <p>Loading cinematic portfolio</p>
+      </div>
+    </div>
+
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <div class="command-palette" id="commandPalette" aria-hidden="true">
+      <div class="command-palette__panel">
+        <div class="command-palette__header">Quick Actions</div>
+        <input
+          type="text"
+          id="commandInput"
+          placeholder="Search sections or press Enter"
+        />
+        <ul id="commandList"></ul>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#hero">
+        <h2>BENJA</h2>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Toggle color theme"
+        >
+          ☀
+        </button>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero section bg_bini" id="hero">
+        <div class="hero__background" aria-hidden="true">
+          <div class="orb orb--one"></div>
+          <div class="orb orb--two"></div>
+          <div class="orb orb--three"></div>
+          <div class="grid-overlay"></div>
+        </div>
+
+        <div class="hero__content">
+          <div class="hero__intro reveal">
+            <p class="eyebrow">
+              Hi, I’m
+              <span data-lang-en="Biniyam Tesfaye" data-lang-am="ቢንያም ተስፋዬ"
+                >Biniyam Tesfaye</span
+              >
+            </p>
+            <h1>
+              <span class="line">Medical Radiology Technologist</span>
+              <span class="line">Diagnostic Sonographer</span>
+              <span class="line">Future Entrepreneur</span>
+              <span class="line">AI Medical Imaging Learner</span>
+              <span class="line">Frontend Developer</span>
+            </h1>
+            <div class="typing-line" aria-live="polite">
+              <span id="typingText"></span>
+              <span class="cursor">|</span>
+            </div>
+            <div class="hero__actions">
+              <a href="#projects" class="btn btn--primary magnetic"
+                >View Projects</a
+              >
+              <a href="#contact" class="btn btn--ghost magnetic"
+                >Let’s Collaborate</a
+              >
+            </div>
+            <div class="social-row">
+              <a
+                href="https://github.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill"
+                >GH</a
+              >
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill"
+                >IN</a
+              >
+              <a
+                href="https://dribbble.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill"
+                >DB</a
+              >
+              <a
+                href="https://behance.net"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill"
+                >BE</a
+              >
+            </div>
+          </div>
+
+          <div class="hero__visual reveal">
+            <div class="hero-card glass-card">
+              <img
+                src="assets/images/profile-photo(1).jpg"
+                alt="Portrait of Biniyam"
+                class="profile-photo"
+              />
+              <div class="hero-card__badge">
+                Available for next-generation experiences
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-strip reveal">
+        <div class="stat-card">
+          <strong>8+</strong>
+          <span>Years Learning</span>
+        </div>
+        <div class="stat-card">
+          <strong>25+</strong>
+          <span>Interfaces Designed</span>
+        </div>
+        <div class="stat-card">
+          <strong>12</strong>
+          <span>Global Collaborations</span>
+        </div>
+        <div class="stat-card">
+          <strong>95%</strong>
+          <span>Performance Focus</span>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About</p>
+          <h2>Where healthcare precision meets digital elegance.</h2>
+          <p>
+            I blend clinical insight, cutting-edge design, and modern
+            engineering to build immersive products that feel effortless and
+            memorable.
+          </p>
+        </div>
+
+        <div class="about__grid">
+          <article class="glass-card about__profile reveal">
+            <img
+              src="assets/images/profile-photo(1).jpg"
+              alt="Biniyam portrait"
+              class="profile-photo"
+            />
+            <div class="about__profile-copy">
+              <h3>Driven by curiosity, shaped by care.</h3>
+              <p>
+                My work sits at the intersection of medical imaging, AI
+                exploration, and premium digital experiences.
+              </p>
+              <div class="pill-list">
+                <span>Vision</span>
+                <span>Mission</span>
+                <span>Core Values</span>
+              </div>
+            </div>
+          </article>
+
+          <div class="about__details">
+            <article class="glass-card reveal">
+              <h3>Education</h3>
+              <p>
+                Radiology Technology and diagnostic imaging foundation with a
+                focus on modern clinical workflow, anatomy, and patient-centered
+                care.
+              </p>
+            </article>
+            <article class="glass-card reveal">
+              <h3>Experience</h3>
+              <p>
+                Hands-on exposure in imaging environments, UI experimentation,
+                and product design for health-tech and creative experiences.
+              </p>
+            </article>
+            <article class="glass-card reveal">
+              <h3>Vision</h3>
+              <p>
+                To shape a future where technology makes healthcare more
+                intuitive, beautiful, and inclusive.
+              </p>
+            </article>
+            <article class="glass-card reveal">
+              <h3>Mission</h3>
+              <p>
+                To create thoughtful interfaces and systems that improve
+                experience, usefulness, and trust.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills" id="skills">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>Crafting experiences with precision and future-ready tools.</h2>
+        </div>
+
+        <div class="skills__grid">
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card__top">
+              <h3>Frontend</h3>
+              <span>95%</span>
+            </div>
+            <div class="progress"><span data-progress="95"></span></div>
+            <p>
+              HTML, CSS, JavaScript, animation systems, and polished UI
+              architecture.
+            </p>
+          </article>
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card__top">
+              <h3>AI</h3>
+              <span>88%</span>
+            </div>
+            <div class="progress"><span data-progress="88"></span></div>
+            <p>
+              Exploring AI in healthcare context, automation, and meaningful
+              product augmentation.
+            </p>
+          </article>
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card__top">
+              <h3>Medical Imaging</h3>
+              <span>91%</span>
+            </div>
+            <div class="progress"><span data-progress="91"></span></div>
+            <p>
+              MRI, Ultrasound, anatomy, diagnostics, and the human side of
+              imaging work.
+            </p>
+          </article>
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card__top">
+              <h3>Cybersecurity</h3>
+              <span>82%</span>
+            </div>
+            <div class="progress"><span data-progress="82"></span></div>
+            <p>
+              Protecting experiences through thoughtful data handling and
+              safe-by-design thinking.
+            </p>
+          </article>
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card__top">
+              <h3>Video Editing</h3>
+              <span>84%</span>
+            </div>
+            <div class="progress"><span data-progress="84"></span></div>
+            <p>
+              Storytelling through motion, pacing, and emotional visual rhythm.
+            </p>
+          </article>
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card__top">
+              <h3>Graphic Design</h3>
+              <span>90%</span>
+            </div>
+            <div class="progress"><span data-progress="90"></span></div>
+            <p>
+              Visual systems, brand language, and elegant interfaces with depth
+              and clarity.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section projects" id="projects">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work built with sensory detail and strategic intent.</h2>
+        </div>
+
+        <div class="filter-row reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="frontend">Frontend</button>
+          <button class="filter-btn" data-filter="ai">AI</button>
+          <button class="filter-btn" data-filter="health">Health</button>
+        </div>
+
+        <div class="projects__grid">
+          <article
+            class="project-card glass-card reveal"
+            data-category="frontend"
+          >
+            <img
+              src="assets/images/image1.png"
+              alt="Visual for a futuristic dashboard project"
+            />
+            <div class="project-card__body">
+              <div class="project-card__meta">Frontend / 2025</div>
+              <h3>Nova Dashboard</h3>
+              <p>
+                Immersive analytics UI with glass surfaces, micro-interactions,
+                and high clarity.
+              </p>
+              <div class="chip-row">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+              <div class="project-card__links">
+                <a href="#" target="_blank">GitHub</a>
+                <a href="#" target="_blank">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" data-category="ai">
+            <img
+              src="assets/images/image2.png"
+              alt="Visual for an AI assistant concept"
+            />
+            <div class="project-card__body">
+              <div class="project-card__meta">AI / 2025</div>
+              <h3>AI in medical Imaging enthusiast</h3>
+              <p>
+                AI-assisted workflow concept for smarter medical image
+                interpretation and communication.
+              </p>
+              <div class="chip-row">
+                <span>Python</span><span>AI</span><span>UX</span>
+              </div>
+              <div class="project-card__links">
+                <a href="#" target="_blank">GitHub</a>
+                <a href="#" target="_blank">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="project-card glass-card reveal"
+            data-category="health"
+          >
+            <img
+              src="assets/images/image3.png"
+              alt="Visual for a medical imaging product"
+            />
+            <div class="project-card__body">
+              <div class="project-card__meta">Health / 2024</div>
+              <h3>Advanced Fetal ultrasound</h3>
+              <p>
+                A specialized prenatal ultrasound that provides a detailed assessment of the baby's anatomy, growth, placenta, amniotic fluid, and blood flow to detect congenital abnormalities and monitor high-risk pregnancies
+              </p>
+              <div class="chip-row">
+                <span>MRI</span><span>Ultrasound</span><span>UI</span>
+              </div>
+              <div class="project-card__links">
+                <a href="#" target="_blank">GitHub</a>
+                <a href="#" target="_blank">Live Demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section experience" id="experience">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Experience</p>
+          <h2>From clinical practice to digital craft.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <h3>2024 — Present</h3>
+              <p>
+                Building premium front-end experiences and exploring AI-driven
+                product concepts with a strong healthcare lens.
+              </p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <h3>2022 — 2024</h3>
+              <p>
+                Developed visual storytelling, brand systems, and polished user
+                flows for creative and technical projects.
+              </p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <h3>2020 — 2022</h3>
+              <p>
+                Worked within medical imaging contexts, strengthening
+                understanding of care, communication, and precision.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section services">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Services</p>
+          <h2>Design systems and digital products for ambitious ideas.</h2>
+        </div>
+
+        <div class="services__grid">
+          <article class="service-card glass-card reveal">
+            <h3>Frontend Development</h3>
+            <p>
+              Fast, polished, premium interfaces with fluid interactions and
+              accessible architecture.
+            </p>
+          </article>
+          <article class="service-card glass-card reveal">
+            <h3>Medical Imaging</h3>
+            <p>
+              Thoughtful visual systems grounded in real-world healthcare needs
+              and diagnosis workflows.
+            </p>
+          </article>
+          <article class="service-card glass-card reveal">
+            <h3>AI Research</h3>
+            <p>
+              Exploration of AI-assisted experiences, experimentation, and
+              future-facing product thinking.
+            </p>
+          </article>
+          <article class="service-card glass-card reveal">
+            <h3>Content Creation</h3>
+            <p>
+              Motion-led storytelling, visual art direction, and compelling
+              digital presence.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section certificates">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Certificates</p>
+          <h2>Milestones that continue shaping the craft.</h2>
+        </div>
+
+        <div class="carousel reveal" id="certificateCarousel">
+          <button
+            class="carousel-btn"
+            data-direction="prev"
+            aria-label="Previous certificate"
+          >
+            ←
+          </button>
+          <div class="carousel-track">
+            <article class="certificate-card glass-card active">
+              <h3>Frontend Excellence</h3>
+              <p>
+                Advanced interface design and performance-focused execution.
+              </p>
+            </article>
+            <article class="certificate-card glass-card">
+              <h3>Medical Imaging Foundations</h3>
+              <p>
+                Clinical imaging fundamentals with human-centered care emphasis.
+              </p>
+            </article>
+            <article class="certificate-card glass-card">
+              <h3>AI Product Thinking</h3>
+              <p>
+                Exploring responsible innovation, strategic systems, and future
+                tools.
+              </p>
+            </article>
+          </div>
+          <button
+            class="carousel-btn"
+            data-direction="next"
+            aria-label="Next certificate"
+          >
+            →
+          </button>
+        </div>
+      </section>
+
+      <section class="section testimonials">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Testimonials</p>
+          <h2>Trusted by collaborators who value clarity and elegance.</h2>
+        </div>
+
+        <div class="testimonial-slider reveal">
+          <article class="testimonial-card glass-card active">
+            <p>
+              “An extraordinary mix of precision, calm, and cinematic design.
+              Every interaction felt intentional.”
+            </p>
+            <strong>— Creative Partner</strong>
+          </article>
+          <article class="testimonial-card glass-card">
+            <p>
+              “The digital experience felt elevated, thoughtful, and deeply
+              human.”
+            </p>
+            <strong>— Product Lead</strong>
+          </article>
+          <article class="testimonial-card glass-card">
+            <p>
+              “A rare blend of healthcare understanding and high-end visual
+              craft.”
+            </p>
+            <strong>— Studio Founder</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="section blog">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Blog</p>
+          <h2>Notes on craft, healthcare, and digital future.</h2>
+        </div>
+
+        <div class="blog__grid">
+          <article class="blog-card glass-card reveal">
+            <h3>Designing calm in complex systems</h3>
+            <p>How thoughtful interfaces reduce friction and create trust.</p>
+          </article>
+          <article class="blog-card glass-card reveal">
+            <h3>What AI can learn from medicine</h3>
+            <p>
+              Precision, empathy, and pattern recognition shape better products.
+            </p>
+          </article>
+          <article class="blog-card glass-card reveal">
+            <h3>Motion as emotion in digital space</h3>
+            <p>Small gestures can make a product feel alive and premium.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s build something that feels unforgettable.</h2>
+        </div>
+
+        <div class="contact__grid">
+          <form
+            class="contact-form glass-card reveal"
+            id="contactForm"
+            novalidate
+          >
+            <label>
+              Name
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <button class="btn btn--primary" type="submit">Send Message</button>
+            <p class="form-status" id="formStatus" aria-live="polite"></p>
+          </form>
+
+          <div class="contact__info glass-card reveal">
+            <h3>Reach out</h3>
+            <p>Email: biniyamtesfaye018@gmail.com</p>
+            <p>Location: Addis Ababa, Ethiopia</p>
+            <div class="map-card">
+              <div class="map-dot"></div>
+              <p>Interactive map preview for future collaboration.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Biniyam Tesfaye. Crafted with motion, clarity, and intent.</p>
+      <a href="#top" class="btn btn--ghost back-to-top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
